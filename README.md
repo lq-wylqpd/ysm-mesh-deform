@@ -80,7 +80,9 @@ While data-driven via `deform.json`, **no human-facing GUI or Blockbench editor 
 
 ## 免责声明与维护说明 / Disclaimer & Maintenance
 
+- **Vibe Coding 说明**：本项目为 **Vibe Coding（AI 辅助编程）** 产物，作者本人编程能力相当有限。
+- **光影测试范围**：仅在 **Oculus + VanillaPlus** 光影下实测过，未测试其他光影加载器或其他光影包。
 - **免责声明**：本作品按「现状（AS IS）」免费开源提供，安装或更新前请务必备份游戏存档；作者不对因版本冲突、模组组合或使用本作品造成的任何存档损坏或其他损失承担责任。
 - **维护说明**：本项目为个人兴趣作品，**随缘维护**，不保证回复或修复所有 Issue，也不承诺跟进后续 Minecraft / Forge / YSM 快照版本迁移；欢迎在遵守 Apache-2.0 协议的前提下自行 Fork 修改与二次开发。
 
-*Disclaimer & Maintenance: Provided "AS IS" under Apache-2.0 — please back up your worlds before installing. This is a casual personal hobby project maintained on a best-effort basis with no guarantee of ongoing updates or future version ports; forks and PRs are welcome under the license.*
+*Disclaimer & Maintenance: This project was built via **vibe coding** (AI-assisted development); the author's own programming skills are quite limited. Tested only with **Oculus + VanillaPlus** shaders — other shader loaders and shader packs are untested. Provided "AS IS" under Apache-2.0; maintained casually on a best-effort basis with no guarantee of future version ports.*
