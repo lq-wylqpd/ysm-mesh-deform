@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "deformers": [
+    {
+      "id": "hikari_skirt",
+      "type": "skirt_drape",
+      "anchor_bone": "Body",
+      "pelvis_bone": "Waist",
+      "visibility_bone": "SkirtDrape",
+      "target_bones": [
+        "SkirtDrape",
+        "SkirtFront",
+        "SkirtBack",
+        "SkirtSideL",
+        "SkirtSideR",
+        "SkirtFrontHem",
+        "SkirtBackHem",
+        "SkirtSideLHem",
+        "SkirtSideRHem"
+      ],
+      "seam_y": 17.18,
+      "seam_lock_depth": 0.75,
+      "skirt_length": 6.5,
+      "ellipse_radius": [2.7, 1.75],
+      "subdivisions": 5,
+      "limbs": [
+        { "start": "RightLeg", "end": "RightLowerLeg" },
+        { "start": "LeftLeg", "end": "LeftLowerLeg" }
+      ],
+      "params": {
+        "max_tilt_deg": 49.0,
+        "front_shorten": 0.17,
+        "side_back_shorten": 0.10,
+        "idle_motion_shorten": 0.055,
+        "floor_clearance": 0.16,
+        "floor_anchor_drop": 6.7
+      }
+    }
+  ]
+}
